@@ -1,0 +1,12 @@
+{
+    "profiles": {
+        "TrialTrack.Modules.StudySetup": {
+            "commandName": "Project",
+            "launchBrowser": false,
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            },
+            "applicationUrl": "https://localhost:25002;http://localhost:25012"
+        }
+    }
+}

@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.5" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.0">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.5" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TrialTrack.Modules\TrialTrack.Modules.Identity\TrialTrack.Modules.Identity.csproj" />
+    <ProjectReference Include="..\TrialTrack.Modules\TrialTrack.Modules.StudySetup\TrialTrack.Modules.StudySetup.csproj" />
+    <ProjectReference Include="..\TrialTrack.Modules\TrialTrack.Modules.Recruitment\TrialTrack.Modules.Recruitment.csproj" />
+    <ProjectReference Include="..\TrialTrack.Modules\TrialTrack.Modules.Operations\TrialTrack.Modules.Operations.csproj" />
+    <ProjectReference Include="..\TrialTrack.Modules\TrialTrack.Modules.Monitoring\TrialTrack.Modules.Monitoring.csproj" />
+    <ProjectReference Include="..\TrialTrack.SharedKernel\TrialTrack.SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>

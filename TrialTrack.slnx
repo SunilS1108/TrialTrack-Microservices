@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TrialTrack.SharedKernel/TrialTrack.SharedKernel.csproj" />
+    <Project Path="TrialTrack.Contracts/TrialTrack.Contracts.csproj" Id="2a4d95d0-d8f0-46ca-87ef-f5157c2d2937" />
+    <Project Path="TrialTrack.Gateway/TrialTrack.Gateway.csproj" Id="8f1e054e-0420-4a6b-970b-f98f7992a40c" />
+  </Folder>
+  <Folder Name="/src/TrialTrack.Modules/">
+    <Project Path="src/TrialTrack.Modules/TrialTrack.Modules.Identity/TrialTrack.Modules.Identity.csproj" />
+    <Project Path="src/TrialTrack.Modules/TrialTrack.Modules.Monitoring/TrialTrack.Modules.Monitoring.csproj" />
+    <Project Path="src/TrialTrack.Modules/TrialTrack.Modules.Operations/TrialTrack.Modules.Operations.csproj" />
+    <Project Path="src/TrialTrack.Modules/TrialTrack.Modules.Recruitment/TrialTrack.Modules.Recruitment.csproj" />
+    <Project Path="src/TrialTrack.Modules/TrialTrack.Modules.StudySetup/TrialTrack.Modules.StudySetup.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TrialTrack.Identity.Tests/TrialTrack.Identity.Tests.csproj" />
+    <Project Path="tests/TrialTrack.Monitoring.Tests/TrialTrack.Monitoring.Tests.csproj" />
+    <Project Path="tests/TrialTrack.Operations.Tests/TrialTrack.Operations.Tests.csproj" />
+    <Project Path="tests/TrialTrack.Recruitment.Tests/TrialTrack.Recruitment.Tests.csproj" />
+    <Project Path="tests/TrialTrack.StudySetup.Tests/TrialTrack.StudySetup.Tests.csproj" />
+  </Folder>
+</Solution>

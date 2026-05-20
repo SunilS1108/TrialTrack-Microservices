@@ -1,0 +1,403 @@
+{
+	"Routes": [
+		{
+			"UpstreamPathTemplate": "/api/auth/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/auth/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5001 
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/users/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/users/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5001
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/user-study-sites/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/user-study-sites/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5001
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/studies/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/studies/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/study-arms/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/study-arms/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/sites/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/sites/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/subjects/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/subjects/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/eligibility-rules/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/eligibility-rules/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/screenings/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/screenings/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/criterion-checks/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/criterion-checks/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/eligibility-decisions/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/eligibility-decisions/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/consent-versions/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/consent-versions/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/consent-records/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/consent-records/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/randomizations/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/randomizations/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5002
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/candidates/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/candidates/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5003
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/campaigns/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/campaigns/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5003
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/contact-attempts/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/contact-attempts/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5003
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/prescreen/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/prescreen/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5003
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/visits/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/visits/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5004
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/visit-plans/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/visit-plans/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5004
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/data-logs/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/data-logs/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5004
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/adverse-events/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/adverse-events/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5004
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/sae-reports/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/sae-reports/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5004
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/con-meds/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/con-meds/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5004
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/lab-results/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/lab-results/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5004
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/deviations/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/deviations/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5004
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/data-queries/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/data-queries/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5004
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/reports/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/reports/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5005
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/trial-reports/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/trial-reports/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5005
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/notifications/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/notifications/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5005
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/pro/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/pro/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5005
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/pro-schedules/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/pro-schedules/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5005
+				}
+			]
+		},
+		{
+			"UpstreamPathTemplate": "/api/device-data/{everything}",
+			"UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+			"DownstreamPathTemplate": "/api/device-data/{everything}",
+			"DownstreamScheme": "https",
+			"DownstreamHostAndPorts": [
+				{
+					"Host": "localhost",
+					"Port": 5005
+				}
+			]
+		}
+	],
+	"GlobalConfiguration": {
+		"BaseUrl": "https://localhost:5000"
+	}
+}
